@@ -1,0 +1,107 @@
+/* frontend/src/components/Chat/ChatWidget.module.css */
+
+.chatToggleButton {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--ifm-color-primary);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.chatContainer {
+  position: fixed;
+  bottom: 80px; /* Adjust based on button height */
+  right: 20px;
+  width: 350px;
+  height: 450px;
+  background-color: var(--ifm-background-color);
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--ifm-color-primary-dark);
+  color: white;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.chatHeader h3 {
+  margin: 0;
+  color: white;
+}
+
+.chatHeader button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.chatMessages {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background-color: var(--ifm-code-background); /* Lighter background for messages */
+}
+
+.message {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 15px;
+  max-width: 80%;
+}
+
+.user {
+  background-color: var(--ifm-color-primary-light);
+  color: white;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.ai {
+  background-color: var(--ifm-navbar-background-color);
+  color: var(--ifm-font-color-base);
+  align-self: flex-start;
+  margin-right: auto;
+}
+
+.chatInputForm {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid var(--ifm-toc-border-color);
+}
+
+.chatInputForm input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 4px;
+  margin-right: 10px;
+  background-color: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+.chatInputForm button {
+  background-color: var(--ifm-color-primary);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}

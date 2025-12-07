@@ -1,0 +1,36 @@
+/* frontend/src/components/Chapter/PersonalizationToggle.module.css */
+
+.toggleContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.label {
+  font-weight: bold;
+  color: var(--ifm-font-color-base);
+}
+
+.select {
+  padding: 8px 12px;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 6px;
+  background-color: var(--ifm-navbar-background-color);
+  color: var(--ifm-font-color-base);
+  font-size: 1rem;
+  cursor: pointer;
+  -webkit-appearance: none; /* Remove default arrow on WebKit browsers */
+  -moz-appearance: none; /* Remove default arrow on Firefox */
+  appearance: none; /* Remove default arrow */
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%20197.3l-131.3-131.4c-4.1-4.1-10.7-4.1-14.9%200L5.3%20197.3c-4.1%204.1-4.1%2010.7%200%2014.9s10.7%204.1%2014.9%200l113.6-113.6c4.1-4.1%2010.7-4.1%2014.9%200l113.6%20113.6c4.2%204.1%2010.8%204.1%2014.9%200S291.2%20201.4%20287%20197.3z%22%2F%3E%3C%2Fsvg%3E'); /* Custom arrow */
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+.select:focus {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 194, 160, 0.25);
+  outline: none;
+}
